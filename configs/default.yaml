@@ -7,7 +7,7 @@ model:
 training:
  lr: 0.001
  batch_size: 64
- epochs: 10
+ epochs: 3
  optimizer: "adam"
  device: "cpu"
 
