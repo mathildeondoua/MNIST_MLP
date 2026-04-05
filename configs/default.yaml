@@ -1,0 +1,17 @@
+model:
+ input_size: 784
+ hidden_sizes: [256,128]
+ activation: "relu"
+ output_size: 10
+
+training:
+ lr: 0.001
+ batch_size: 64
+ epochs: 10
+ optimizer: "adam"
+
+data:
+ data_path: "./data/"
+
+technical:
+ seed: 42
